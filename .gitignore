@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# 실행하면 생기는 설정과 결과
+config.json
+download/
+output/
+dist/
+build/
+*.spec
+wheels/
+.venv/
